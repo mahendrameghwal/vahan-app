@@ -1,0 +1,26 @@
+.fraud-alert {
+  flex: 60 1 0%;
+  min-width: 0;
+  display: flex;
+  background: #007481;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.fraud-alert__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover; /* Fills container fully */
+  object-position: left center; /* Keeps critical text on the left from getting cropped */
+  background: #007481;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .fraud-alert {
+    width: 100%;
+  }
+}

@@ -1,0 +1,83 @@
+.india-map-panel {
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  flex: 40 1 0%;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.map-panel__header {
+  background: linear-gradient(135deg, #1565a0 0%, #1e8bc3 100%);
+  padding: 12px 16px;
+  text-align: center;
+}
+
+.map-panel__header h2 {
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+}
+
+/* Body */
+.india-map__body {
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  flex: 1;
+}
+
+.india-map__container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.india-map__skeleton {
+  width: 200px;
+  height: 250px;
+  background: linear-gradient(110deg, #e4eaf0 30%, #f0f4f8 50%, #e4eaf0 70%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 8px;
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.india-map__img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.1));
+}
+
+.india-map__img--loaded {
+  opacity: 1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .india-map-panel {
+    display: none;
+  }
+}
+
+

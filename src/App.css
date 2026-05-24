@@ -1,0 +1,36 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f4f7fa;
+}
+
+.app-main {
+  flex: 1;
+  padding: 16px 20px 20px;
+  width: 100%;
+}
+
+.main-layout {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+  max-width: 100%;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+  .main-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-main {
+    padding: 10px;
+  }
+}
+
